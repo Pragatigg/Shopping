@@ -91,16 +91,19 @@ android {
             minSdkVersion rootProject.ext.minSdkVersion
             applicationId "com.example.shopping"
             targetSdkVersion rootProject.ext.targetSdkVersion
+            resValue "string", "app_name", "Shopping"
         }
         staging {
             minSdkVersion rootProject.ext.minSdkVersion
             applicationId "com.example.shopping.staging"
             targetSdkVersion rootProject.ext.targetSdkVersion
+            resValue "string", "app_name", "Shopping Stage"
         }
         development {
             minSdkVersion rootProject.ext.minSdkVersion
             applicationId "com.example.shopping.development"
             targetSdkVersion rootProject.ext.targetSdkVersion
+            resValue "string", "app_name", "Shopping Dev"
         }
     }
 

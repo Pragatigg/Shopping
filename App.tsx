@@ -5,16 +5,16 @@
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { StyleSheet, View, Text } from 'react-native';
+import DeviceInfo from 'react-native-device-info';
+import Config from "react-native-config";
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+  const bundleId = DeviceInfo.getBundleId();
   return (
     <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
+      <Text>Hello World! {Config.API_URL} </Text>
+      <Text>Bundle ID: {bundleId}</Text>
     </View>
   );
 }
@@ -22,6 +22,8 @@ function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    justifyContent: "center",
+    alignItems: "center"
   },
 });
 

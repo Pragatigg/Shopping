@@ -1,4 +1,4 @@
-package com.shopping
+package com.example.shopping
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
+    "clearEnv": "rm -f node_modules/react-native-config/ios/ReactNativeConfig/GeneratedDotEnv.m",
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
@@ -13,7 +14,11 @@
     "android:staging:debug": "react-native run-android --mode=stagingDebug",
     "android:staging:release": "react-native run-android --mode=stagingRelease",
     "android:production:debug": "react-native run-android --mode=productionDebug",
-    "android:production:release": "react-native run-android --mode=productionRelease"
+    "android:production:release": "react-native run-android --mode=productionRelease",
+    "ios:dev": "npm run clearEnv && react-native run-ios --mode='DevelopmentDebug' --scheme 'Shopping (Development)'",
+    "ios:staging": "npm run clearEnv && react-native run-ios --mode='StagingDebug' --scheme 'Shopping (Staging)'",
+    "ios:production:debug": "npm run clearEnv && react-native run-ios --mode='ProductionDebug' --scheme 'Shopping (Production)'",
+    "ios:production:release": "npm run clearEnv && react-native run-ios --mode='ProductionRelease' --scheme 'Shopping (Production)'"
   },
   "dependencies": {
     "@react-native/new-app-screen": "0.80.2",
